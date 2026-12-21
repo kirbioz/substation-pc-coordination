@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# AutoCAD temporary/backup files
+*.bak
+*.dwl
+*.dwl2
+plot.log
+
+# OS
+.DS_Store
+Thumbs.db

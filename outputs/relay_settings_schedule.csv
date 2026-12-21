@@ -1,0 +1,4 @@
+ANSI_Device,Location,Voltage_Base_kV,CT_Ratio,Curve_Type,Pickup_51_Primary_A,Pickup_51_Secondary_A,TDS,Pickup_50_Primary_A,Pickup_50_Secondary_A,Trip_Time_at_12345A_s,CTI_Margin_Bus_Fault_s,CTI_Margin_4499A_s,Status
+50/51-F1,12.47 kV Feeder 1 Breaker,12.47,600:5,IEEE VI (C37.112),400.0,3.33,1.5,4500,37.5,0.05,N/A (Primary),N/A (Primary),BASELINE
+51-M,12.47 kV Main Secondary Breaker,12.47,1200:5,IEEE VI (C37.112),1200.0,5.0,0.65,Disabled,Disabled,0.441,0.391,0.325,PASS
+51-P,69 kV Transformer Primary Breaker,69.0,300:5,IEEE VI (C37.112),270.0,4.5,0.95,Disabled,Disabled,0.743,0.303,N/A,PASS
